@@ -42,6 +42,11 @@ const config: ExpoConfig = {
       }
     : {}),
   web: { bundler: "metro", favicon: "./assets/graphics/icon-r.png" },
+  // GitHub Pages supplies its actual base path at web export time.
+  // Local development and native builds continue to use the default root.
+  ...(process.env.EXPO_WEB_BASE_URL
+    ? { experiments: { baseUrl: process.env.EXPO_WEB_BASE_URL } }
+    : {}),
   plugins: [
     [
       "expo-camera",
