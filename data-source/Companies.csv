@@ -1,0 +1,175 @@
+company_id,rr_id,company_name_jp,company_name_en,company_url
+1,11,JRï¿½ï¿½ï¿½,JR Hokkaido,http://www.jrhokkaido.co.jp/
+2,11,JRï¿½ï¿½ï¿½,JR East,http://www.jreast.co.jp/
+3,11,JRï¿½ï¿½,JR Central,http://jr-central.co.jp/
+4,11,JRï¿½ï¿½ï¿½,JR West,http://www.westjr.co.jp/
+5,11,JRï¿½ï¿½,JR Shikoku,http://www.jr-shikoku.co.jp/
+6,11,JRï¿½ï¿½,JR Kyushu,http://www.jrkyushu.co.jp/
+11,21,ýýýýýýýýýýýý,Tobu Railway,http://www.tobu.co.jp/
+12,22,ýýýýýýýýýýýý,Seibu Railway,http://www.seibu-group.co.jp/railways/
+13,23,ýýýýýýýýýýýý,Keisei Electric Railway,http://www.keisei.co.jp/
+14,24,ýýýýýýýýýýýý,Keio Corporation,http://www.keio.co.jp/
+15,25,ýýýýýýýýýýýýýýý,Odakyu Electric Railway,http://www.odakyu.jp/
+16,26,ýýýýýýýýýýýý,Tokyu Railways,http://www.tokyu.co.jp/
+17,27,ýýýýýýýýýýýý,Keikyu Corporation,http://www.keikyu.co.jp/
+18,28,ýýýýýýýýýýýýýýý,Tokyo Metro,http://www.tokyometro.jp/
+19,29,ýýýýýýýýýýýý,Sagami Railway,http://www.sotetsu.co.jp/
+20,30,ýýýýýýýýýýýýýýý,Nagoya Railroad,http://www.meitetsu.co.jp/
+21,31,ýýýýýýýýýýýýýýýýýý,Kintetsu Railway,http://www.kintetsu.co.jp/
+22,32,ýýýýýýýýýýýý,Nankai Electric Railway,http://www.nankai.co.jp/
+23,33,ýýýýýýýýýýýý,Keihan Electric Railway,http://www.keihan.co.jp/
+24,34,ýýýýýýýýýýýý,Hankyu Railway,http://rail.hankyu.co.jp/
+25,35,ýýýýýýýýýýýý,Hanshin Electric Railway,http://rail.hanshin.co.jp/
+26,36,ýýýýýýýýýýýýýýý,Nishi-Nippon Railroad,http://www.nishitetsu.co.jp/
+101,99,ýýýýýýýýýýýýýýýýýý,Sapporo City Transportation Bureau,http://www.city.sapporo.jp/st/
+252,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýý,Sapporo City Transportation Business Promotion Corporation,https://www.stsp.or.jp/
+102,99,ýýýýýýýýýýýýýýýýýý,Hakodate City Transportation Bureau,http://www.city.hakodate.hokkaido.jp/transport/
+103,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýýýýý,Hokkaido Chihoku Kogen Railway,
+248,99,ýýýýýýýýýýýýýýýýýýýýýýýý,South Hokkaido Railway,http://www.shr-isaribi.jp
+104,99,ýýýýýýýýýýýý,Tsugaru Railway,http://tsutetsu.com/
+105,99,ýýýýýýýýýýýý,Konan Railway,http://konantetsudo.jp/
+106,99,ýýýýýýýýýýýýýýýýýýýýý,Towada Kanko Electric Railway,http://www.toutetsu.co.jp/
+107,99,IGRï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½,IGR Iwate Galaxy Railway,http://www.igr.jp/
+108,99,ýýýýýýýýýýýýýýý,Aoimori Railway,http://aoimorirailway.com/
+109,99,ýýýýýýýýýýýý,Sanriku Railway,http://www.sanrikutetsudou.com/
+110,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Akita Nairiku Jukan Railway,http://www.akita-nairiku.com/
+111,99,ýýýýýýýýýýýýýýýýýý,Yuri Kogen Railway,http://www.obako5.com/
+112,99,ýýýýýýýýýýýý,Yamagata Railway,http://www.flower-liner.jp/
+113,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Kurihara Denen Railway,
+114,99,ýýýýýýýýýýýýýýý,AbukumaExpress,http://www.abukyu.co.jp/
+115,99,ýýýýýýýýýýýýýýýýýý,Sendai City Transportation Bureau,http://www.kotsu.city.sendai.jp/
+116,99,ýýýýýýýýýýýý,Fukushima Transportation,http://www.fukushima-koutu.co.jp/
+117,99,ýýýýýýýýýýýý,Aizu Railway,http://www.aizutetsudo.jp/
+250,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýý,Utsunomiya Light Rail,https://www.miyarail.co.jp/
+118,99,ýýýýýýýýýýýýýýýýýý,Sendai Airport Transit,http://www.senat.co.jp/
+119,99,ýýýýýýýýýýýýýýýýýý,Tokyo Metropolitan Bureau of Transportation,http://www.kotsu.metro.tokyo.jp/
+120,99,ýýýýýýýýýýýý,Chichibu Railway,http://www.chichibu-railway.co.jp/
+121,99,ýýýýýýýýýýýýýýýýýý,Saitama Railway,http://www.s-rail.co.jp/
+122,99,ýýýýýýýýýýýýýýý,Isumi Railway,http://www.isumirail.co.jp/
+123,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Metropolitan Intercity Railway,http://www.mir.co.jp/
+124,99,ýýýýýýýýýýýýýýýýýý,Yokohama Minatomirai Railway,http://www.mm21railway.co.jp/
+125,99,ýýýýýýýýýýýýýýý,Yurikamome,http://www.yurikamome.co.jp/
+126,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Watarase Keikoku Railway,http://www.watetsu.com/
+127,99,ýýýýýý,Yamaman,http://www.yamaman.co.jp/
+128,99,ýýýýýýýýýýýýýýýýýý,Izuhakone Railway,http://www.izuhakone.co.jp/
+129,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýý,Hitachinaka Seaside Railway,http://www.hitachinaka-rail.co.jp/
+130,99,ýýýýýýýýýýýýýýýýýý,Yokohama City Transportation Bureau,http://www.city.yokohama.lg.jp/koutuu/
+131,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýýýýý,Yokohama Seaside Line,http://www.seasideline.co.jp/
+132,99,ýýýýýýýýýýýý,Kanto Railway,http://www.kantetsu.co.jp/
+133,99,ýýýýýýýýýýýýýýý,Enoshima Electric Railway,http://www.enoden.co.jp/
+134,99,ýýýýýýýýýýýýýýýýýýýýý,Saitama New Urban Transit,http://www5.ocn.ne.jp/~snut/
+135,99,ýýýýýýýýýýýý,Kashima Railway,http://www.kantetsu.co.jp/katetsu/
+136,99,ýýýýýýýýýýýýýýýýýý,Kashima Rinkai Railway,http://www.rintetsu.co.jp/
+137,99,ýýýýýýýýýýýý,Shibayama Railway,http://www.sibatetu.co.jp/
+138,99,ýýýýýýýýýýýý,Kominato Railway,http://www.kominato.co.jp/
+139,99,ýýýýýýýýýýýýýýýýýýýýý,Shonan Monorail,http://www.shonan-monorail.co.jp/
+140,99,ýýýýýýýýýýýý,Joshin Dentetsu,http://www.joshin-dentetsu.co.jp/
+141,99,ýýýýýýýýýýýýýýýýýý,Jomo Electric Railway,http://www.jomorailway.com/
+142,23,ýýýýýýýýýýýýýýý,Shin-Keisei Electric Railway,
+143,99,ýýýýýýýýýýýý,Moka Railway,http://www.moka-railway.co.jp/
+144,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýý,Chiba Urban Monorail,http://www.chiba-monorail.co.jp/
+145,99,ýýýýýý,Ryutetsu,http://www.kanko.chuo.chiba.jp/kanko/3297/
+146,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýý,Tama Toshi Monorail,http://www.tama-monorail.co.jp/
+147,99,ýýýýýýýýýýýýýýýýýý,Choshi Electric Railway,http://www.choshi-dentetsu.jp/
+148,99,ýýýýýýýýýýýýýýýýýýýýý,Tokyo Monorail,http://www.tokyo-monorail.co.jp/
+149,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Tokyo Waterfront Area Rapid Transit,http://www.twr.co.jp/
+150,99,ýýýýýýýýýýýýýýýýýý,Toyo Rapid Railway,http://www.toyokosoku.co.jp/
+151,99,ýýýýýýýýýýýýýýý,Odakyu Hakone,https://www.odakyu-hakone.jp/
+152,99,ýýýýýýýýýýýý,Hokuso-Railway,http://www.hokuso-railway.co.jp/
+153,99,ýýýýýýýýýýýý,Yagan Railway,http://www.yagan.co.jp/
+154,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Fuji Kyuko,http://www.fujikyu.co.jp/
+155,99,ýýýýýýýýýýýý,Hokuetsu Express,http://www.hokuhoku.co.jp/
+156,99,ýýýýýýýýýýýýýýý,Shinano Railway,http://www.shinanorailway.co.jp/
+157,99,ýýýýýýýýýýýý,Ueda Kotsu,http://www.ukg.co.jp/
+158,99,ýýýýýýýýýýýý,Nagano Electric Railway,http://www.nagaden-net.co.jp/
+159,99,ýýýýýýýýýýýýýýýýýý,Alpico Kotsu,http://www.alpico.co.jp/traffic/
+160,99,ýýýýýýýýýýýýýýýýýý,Toyama Chihou Railway,http://www.chitetsu.co.jp/
+161,99,ýýýýýýýýýýýý,Kamioka Railway,
+163,99,ýýýýýýýýý,Manyosen,http://www1.coralnet.or.jp/manyosen/
+162,99,ýýýýýýýýýýýýýýýýýý,Kurobe Gorge Railway,http://www.kurotetu.co.jp/
+164,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Toyama Light Rail,http://www.t-lr.co.jp/
+165,99,ýýýýýýýýýýýý,Hokuriku Railroad,http://www.hokutetsu.co.jp/
+244,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýý,Echigo Tokimeki Railway,https://www.echigo-tokimeki.co.jp/
+245,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýý,Ainokaze Toyama Railway,http://ainokaze.co.jp/
+246,99,IRï¿½ï¿½ï¿½ï¿½ï¿½ï¿½,IR Ishikawa Railway,http://www.ishikawa-railway.jp
+251,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Hapi-Line Fukui,https://www.hapi-line.co.jp/
+166,99,ýýýýýýýýýýýý,Noto Railway,http://www.incl.ne.jp/ntr/
+167,99,ýýýýýýýýýýýýýýýýýý,Echizen Railway,http://www.echizen-tetudo.co.jp/
+168,99,ýýýýýýýýýýýý,Fukui Railway,http://www.fukutetsu.jp/
+169,99,ýýýýýýýýýýýý,Izukyu Corporation,http://www.izukyu.co.jp/
+170,99,ýýýýýýýýýýýý,Gakunan Railway,http://www.fujikyu.co.jp/gakunan/
+171,99,ýýýýýýýýýýýý,Shizuoka Railway,http://www.shizutetsu.co.jp/
+172,99,ýýýýýýýýýýýýýýýýýýýýý,Tenryu Hamanako Railroad,http://www.tenhama.co.jp/
+173,99,ýýýýýýýýýýýý,Enshu Railway,http://www.entetsu.co.jp/
+174,99,ýýýýýýýýýýýýýýý,Oigawa Railway,http://www.oigawa-railway.co.jp/
+175,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýý,Nagoya Seaside Rapid Railway,http://www.aonamiline.co.jp/
+176,99,ýýýýýýýýýýýýýýýýýý,Tokai Transport Service,http://www.tkj-i.co.jp/
+177,99,ýýýýýýýýýýýýýýýýýý,Aichi Loop Railway,http://www.aikanrailway.co.jp/
+178,99,ýýýýýýýýýýýýýýýýýý,Aichi Rapid Transit,http://www.linimo.jp/
+179,99,ýýýýýýýýýýýýýýýýýýýýý,Nagoya City Transportation Bureau,http://www.kotsu.city.nagoya.jp/
+180,99,ýýýýýýýýýýýýýýýýýý,Tokadai New Transit,
+181,99,ýýýýýýýýýýýý,Toyohashi Railroad,http://www.toyotetsu.com/
+182,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýý,Nagoya Guideway Bus,http://www.guideway.co.jp/
+183,99,ýýýýýýýýýýýý,Akechi Railway,http://www.aketetsu.co.jp/
+184,99,ýýýýýýýýýýýýýýý,Nagaragawa Railway,http://www.nagatetsu.co.jp/
+185,99,ýýýýýýýýýýýý,Tarumi Railway,http://tarumi-railway.com/
+186,99,ýýýýýýýýýýýý,Sangi Railway,http://www.sangirail.co.jp/
+187,99,ýýýýýýýýýýýý,Ise Railway,http://www.isetetu.co.jp/
+188,99,ýýýýýýýýýýýý,Iga Railway,http://www.igatetsu.co.jp/
+189,99,ýýýýýýýýýýýý,Yoro Railway,http://www.yororailway.co.jp/
+247,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýýýýý,Yokkaichi Asunarou Railway,
+190,99,ýýýýýýýýýýýý,Ohmi Railway,http://www.ohmitetudo.co.jp/
+191,99,ýýýýýýýýýýýýýýýýýý,Shigaraki Kohgen Railway,http://www.biwa.ne.jp/skr/
+192,99,ýýýýýýýýýýýýýýýýýýýýý,Sagano Scenic Railway,http://www.sagano-kanko.co.jp/
+193,99,ýýýýýýýýýýýý,Eizan Electric Railway,http://eizandensha.co.jp/
+194,99,ýýýýýýýýýýýýýýýýýý,Kyoto Tango Railway,http://travel.willer.co.jp/campaign/tantetsu/
+195,99,ýýýýýýýýýýýýýýýýýý,Kyoto Municipal Transportation Bureau,http://www.city.kyoto.lg.jp/kotsu/
+196,99,ýýýýýýýýýýýýýýýýýý,Keifuku Electric Railroad,http://www.keifuku.co.jp/
+197,99,ýýýýýýýýýýýýýýýýýýýýý,Kita-Osaka Kyuko Railway,http://www.kita-kyu.co.jp/
+198,32,ýýýýýýýýýýýýýýýýýý,Semboku Rapid Railway,
+199,99,ýýýýýýýýýýýý,Mizuma Railway,http://www.suitetsu.com/
+249,99,Osaka Metro,Osaka Metro,http://www.osakametro.co.jp
+200,99,ýýýýýýýýýýýýýýýýýý,Osaka Municipal Transportation Bureau,http://www.city.osaka.lg.jp/toshikotsu/
+201,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýý,Osaka Monorail,http://www.osaka-monorail.co.jp/
+202,99,ýýýýýýýýýýýýýýýýýý,Hankai Tramway,http://www.hankai.co.jp/
+203,99,ýýýýýýýýýýýýýýýýýý,Kobe Rapid Transit Railway,http://www.kobe-kousoku.jp/
+204,99,ýýýýýýýýýýýý,Kobe Electric Railway,http://www.shintetsu.co.jp/
+205,99,ýýýýýýýýýýýýýýýýýý,Hokushin Kyuko Railway,http://www.hokushinkyuko.co.jp/
+206,99,ýýýýýýýýýýýýýýýýýý,Sanyo Electric Railway,http://www.sanyo-railway.co.jp/
+207,99,ýýýýýýýýýýýý,Nose Electric Railway,http://noseden.hankyu.co.jp/
+208,99,ýýýýýýýýýýýý,Miki Railway,
+209,99,ýýýýýýýýýýýý,Hojo Railway,http://www.hojorailway.jp/
+210,99,ýýýýýýýýýýýý,Chizu Express,http://www.chizukyu.co.jp/
+211,99,ýýýýýýýýýýýýýýýýýý,Kobe Municipal Transportation Bureau,http://www.city.kobe.lg.jp/
+212,99,ýýýýýýýýýýýýýýý,Kobe New Transit,http://www.knt-liner.co.jp/
+213,99,ýýýýýýýýýýýý,Kishu Railway,http://www.kitetsu.co.jp/
+214,99,ýýýýýýýýýýýýýýý,Wakayama Electric Railway,http://www.wakayama-dentetsu.co.jp/
+215,99,ýýýýýýýýýýýý,Wakasa Railway,http://www.infosakyu.ne.jp/~wakatetu/
+216,99,ýýýýýýýýýýýý,Ichibata Electric Railway,http://www.ichibata.co.jp/railway/
+217,99,ýýýýýýýýýýýýýýýýýý,Mizushima Rinkai Railway,http://www.mizurin.co.jp/
+218,99,ýýýýýýýýýýýý,Ibara Railway,http://plus.harenet.ne.jp/~ibarasen/
+219,99,ýýýýýýýýýýýýýýýýýý,Okayama Electric Tramway,http://www.okayama-kido.co.jp/
+220,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýýýýý,Skyrail Service,
+221,99,ýýýýýýýýýýýýýýýýýý,Hiroshima Rapid Transit,http://astramline.co.jp/
+222,99,ýýýýýýýýýýýý,Hiroshima Electric Railway,http://www.hiroden.co.jp/
+223,99,ýýýýýýýýýýýý,Nishikigawa Railway,http://nishikigawa.com/
+224,99,ýýýýýýýýýýýýýýýýýý,Asa Coast Railway,http://www.asatetu.v-co.jp/
+225,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Takamatsu-Kotohira Electric Railroad,http://www.kotoden.co.jp/
+226,99,ýýýýýýýýýýýý,Iyo Railway,http://www.iyotetsu.co.jp/
+227,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Tosa Kuroshio Railway,http://www.tosakuro.co.jp/
+228,99,ýýýýýýýýýýýýýýýýýý,Tosa Electric Railway,http://www.tosaden.co.jp/
+229,99,ýýýýýýýýýýýý,Amagi Railway,http://www.amatetsu.jp/
+230,99,ýýýýýýýýýýýýýýýýýý,Heisei Chikuhou Railway,http://www.heichiku.net/
+231,99,ýýýýýýýýýýýýýýýýýý,Fukuoka City Transportation Bureau,http://subway.city.fukuoka.lg.jp/
+232,99,ýýýýýýýýýýýýýýýýýýýýý,Kitakyushu Urban Monorail,http://www.kitakyushu-monorail.co.jp/
+233,99,ýýýýýýýýýýýýýýýýýý,Chikuho Electric Railroad,http://www.chikutetsu.co.jp/
+234,99,ýýýýýýýýýýýý,Matsuura Railway,http://www.matutetu.com/
+235,99,ýýýýýýýýýýýý,Shimabara Railway,http://www.shimatetsu.co.jp/
+236,99,ýýýýýýýýýýýýýýýýýý,Nagasaki Electric Tramway,http://www.naga-den.com/
+237,99,ýýýýýýýýýýýýýýýýýý,Kumamoto Electric Railway,http://www.kumamotodentetsu.co.jp/
+238,99,ýýýýýýýýýýýýýýý,Minamiaso Railway,http://www.mt-torokko.com/
+239,99,ýýýýýýýýýýýýýýý,Kumagawa Railroad,http://www.kumagawa-rail.com/
+240,99,ýýýýýýýýýýýýýýýýýýýýýýýý,Hisatsu Orange Railway,http://www.hs-orange.com/
+241,99,ýýýýýýýýýýýýýýýýýý,Kumamoto City Transportation Bureau,http://www.kotsu-kumamoto.jp/
+242,99,ýýýýýýýýýýýýýýýýýýýýý,Kagoshima City Transportation Bureau,http://www.kotsu-city-kagoshima.jp/
+243,99,ýýýýýýýýýýýýýýýýýýýýýýýýýýý,Okinawa Urban Monorail,http://www.yui-rail.co.jp/
